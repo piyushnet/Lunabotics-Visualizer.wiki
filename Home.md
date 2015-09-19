@@ -6,7 +6,7 @@ It is at the heart of the command/control room and provides all the teams with v
 
 It allows multiple instances to run on different/same machine(s). It also allows multiple Lunabots to be monitored simulatneously. In addition, you can select the communcation interface between Wifi and Wired Ethernet depending on your needs. (Please see Communications Tab for Details.)
 
-https://github.com/piyushnet/Lunabotics-Visualizer/blob/master/AutomationStudio/Preview/03_Communications.png
+![](https://github.com/piyushnet/Lunabotics-Visualizer/blob/master/AutomationStudio/Preview/03_Communications.png)
 
 Organisation of Information:
 
