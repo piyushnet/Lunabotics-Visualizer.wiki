@@ -1,17 +1,17 @@
 # Lunabotics-Visualizer
 Visualizer is the Human Machine Interface for Purdue Lunabot !
 
-Summary:
+**Summary:**
 It is at the heart of the command/control room and provides all the teams with valuable information EARLY in the design & build process and more importantly during the competition.
 
 ![](https://github.com/piyushnet/Lunabotics-Visualizer/blob/master/AutomationStudio/Preview/02_Overview.png)
 
-Organisation of Information:
+**Organisation of Information:**
 The overview window allows the key parameters to be monitored at a glance. Further, the Team Specific Tabs allow detailed supervision of parameters related to a particular team. This means, each team can request the variables they would like to monitor during the design/build phase and during the competition.
 
 
 
-Communications:
+**Communications:**
 It allows multiple instances to run on different/same machine(s). It also allows multiple Lunabots to be monitored simulatneously. In addition, you can select the communcation interface between Wifi and Wired Ethernet depending on your needs. (Please see Communications Tab for Details.)
 
 ![](https://github.com/piyushnet/Lunabotics-Visualizer/blob/master/AutomationStudio/Preview/03_Communications.png)
